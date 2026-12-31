@@ -89,7 +89,7 @@ def main():
                 print("Comando no válido. Use 'i', 'p', 'exit' o comandos Arduino.")
                 
     except KeyboardInterrupt:
-        print("\N Interrupción por teclado.")
+        print("\n Interrupción por teclado.")
     finally:
         state["writing_enabled"] = False
         send_command(ser, 'E')

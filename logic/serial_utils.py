@@ -4,7 +4,7 @@ Configuracion y control de puertos con placa Arduino.
 
 import serial
 import serial.tools.list_ports
-from config import BAUD_RATE, READ_TIMEOUT
+from .config import BAUD_RATE, READ_TIMEOUT
 
 def find_com_port():
     """Lista puertos y pide al usuario elegir uno manualmente."""

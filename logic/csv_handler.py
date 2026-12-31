@@ -3,7 +3,7 @@ Creacion y gestion de archivos de salida en formato .csv.
 """
 
 import csv
-from config import WORKING_DIR, state
+from .config import WORKING_DIR, state
 
 def initialize_csv(filename_base: str) -> str:
     base_path = WORKING_DIR / filename_base
